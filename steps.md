@@ -1,0 +1,20 @@
+CREATE DATABASE jobdeck_db
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+pip uninstall django -y
+
+pip install "Django>=5.2,<5.3"
+pip freeze > requirements.txt
+
+asgiref==3.14.0
+bcrypt==5.1.0
+Django==5.2.20
+django-cors-headers==4.9.0
+djangorestframework==3.18.3
+djangorestframework_simplejwt==5.5.1
+PyJWT==2.15.1
+PyMySQL==1.2.4
+python-dotenv==1.2.4
+sqlparse==0.6.1
+tzdata==2026.6

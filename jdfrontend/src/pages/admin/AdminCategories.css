@@ -1,0 +1,272 @@
+
+.categories-page {
+  padding: 28px;
+  color: #1e293b;
+}
+
+.categories-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.categories-eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+  letter-spacing: 1px;
+}
+
+.categories-heading h1 {
+  margin: 8px 0;
+  font-size: 27px;
+}
+
+.categories-heading p {
+  color: #64748b;
+  margin: 0;
+}
+
+.category-add-btn,
+.category-save-btn {
+  background: #2563eb;
+  color: white;
+  border: 0;
+  padding: 11px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.category-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.category-stat-card,
+.category-content {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.category-stat-card span {
+  display: block;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.category-stat-card strong {
+  display: block;
+  font-size: 26px;
+  margin-top: 9px;
+}
+
+.category-toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.category-toolbar input,
+.category-toolbar select,
+.category-modal input:not([type="checkbox"]),
+.category-modal textarea {
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  padding: 11px;
+  font: inherit;
+}
+
+.category-toolbar input {
+  flex: 1;
+}
+
+.category-table-wrapper {
+  overflow-x: auto;
+}
+
+.category-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.category-table th,
+.category-table td {
+  text-align: left;
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 13px;
+}
+
+.category-table th {
+  color: #64748b;
+  background: #f8fafc;
+}
+
+.category-name {
+  font-weight: 700;
+}
+
+.category-status {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.category-status.active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.category-status.inactive {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.category-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.category-actions button {
+  padding: 7px 10px;
+  border: 1px solid #cbd5e1;
+  background: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.category-empty {
+  text-align: center;
+  padding: 30px;
+  color: #64748b;
+}
+
+.category-success,
+.category-error {
+  padding: 12px;
+  border-radius: 7px;
+  margin-bottom: 15px;
+}
+
+.category-success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.category-error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.category-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: #0008;
+  display: grid;
+  place-items: center;
+  padding: 15px;
+}
+
+.category-modal {
+  background: white;
+  width: 100%;
+  max-width: 480px;
+  padding: 24px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.category-modal-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.category-modal-heading h2 {
+  margin: 0 0 6px;
+}
+
+.category-modal-heading p {
+  color: #64748b;
+  margin: 0;
+  font-size: 13px;
+}
+
+.category-close-btn {
+  border: 0;
+  background: none;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+.category-modal label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.category-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.category-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.category-cancel-btn {
+  background: white;
+  border: 1px solid #cbd5e1;
+  padding: 10px 16px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.category-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .categories-page {
+    padding: 16px;
+  }
+
+  .categories-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .category-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .category-toolbar {
+    flex-direction: column;
+  }
+
+  .category-toolbar input,
+  .category-toolbar select {
+    width: 100%;
+  }
+
+  .category-modal {
+    padding: 18px;
+  }
+}
